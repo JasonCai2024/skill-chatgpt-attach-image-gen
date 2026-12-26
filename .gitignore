@@ -1,0 +1,36 @@
+# ---- 凭证与本地敏感配置 ----
+.env
+.env.*
+!.env.example
+data/credentials.json
+**/credentials.json
+*.pem
+*.key
+*.p12
+
+# ---- 运行时产物 ----
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ---- 临时与下载中间物 ----
+*.tmp
+*.crdownload
+*.part
+prompts/
+manifest.local.json
+attachments/
+
+# ---- 日志与系统文件 ----
+*.log
+info.log
+debug.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 编辑器 ----
+.vscode/
+.idea/
